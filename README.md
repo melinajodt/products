@@ -6,7 +6,7 @@ Explore a beautifully styled product collection powered by the **DummyJSON API**
 
 ## 🌸 Live Demo
 
-🔗 **[Explore Lumière Beauty](YOUR-LIVE-DEMO-LINK)**
+🔗 **[Explore Lumière Beauty](https://melinajodt.github.io/products/)**
 
 *Replace the link above with your GitHub Pages live demo URL.*
 
